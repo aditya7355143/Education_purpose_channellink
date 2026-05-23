@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Access Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #6366f1;
+            --text: #ffffff;
+            --card-glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Outfit', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .header { text-align: center; margin: 40px 0; }
+        .header h1 { font-size: 2.5rem; letter-spacing: -1px; margin-bottom: 10px; }
+        .header p { color: #a1a1aa; }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .channel-card {
+            background: var(--card-glass);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .channel-card:hover { border-color: var(--accent); transform: translateY(-5px); }
+
+        .join-btn {
+            display: block;
+            background: var(--accent);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(99, 102, 241, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+        }
+
+        .join-btn:hover { background: #4f46e5; transform: scale(1.02); }
+
+        .guide {
+            margin-top: 50px;
+            max-width: 800px;
+            background: rgba(99, 102, 241, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px dashed var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Exclusive Access</h1>
+        <p>Join our premium channels to scale your knowledge.</p>
+    </div>
+
+    <div class="container">
+        <!-- Channel 1 -->
+        <div class="channel-card">
+            <h3>Channel Alpha</h3>
+            <p>Get daily expert insights and market analysis.</p>
+            <a href="https://t.me/+YRVHFLOEKfU0MjQ1" class="join-btn" target="_blank">Join Now <i class="fa-brands fa-telegram"></i></a>
+        </div>
+
+        <!-- Channel 2 -->
+        <div class="channel-card">
+            <h3>Strategy Hub</h3>
+            <p>Advanced technical setups and strategy guides.</p>
+            <a href="https://t.me/+BmZ4nfg-jXY1OTQ1" class="join-btn" target="_blank">Join Now <i class="fa-brands fa-telegram"></i></a>
+        </div>
+
+        <!-- Channel 3 -->
+        <div class="channel-card">
+            <h3>VIP Elite</h3>
+            <p>Premium support and exclusive community access.</p>
+            <a href="https://t.me/+Op1X8w26eSA3ZjVl" class="join-btn" target="_blank">Join Now <i class="fa-brands fa-telegram"></i></a>
+        </div>
+    </div>
+
+    <div class="guide">
+        <h3>💡 How to Join?</h3>
+        <ol>
+            <li>Click the <b>"Join Now"</b> button above.</li>
+            <li>If you have Telegram, it will open the app automatically.</li>
+            <li>Tap "Join Channel" inside the Telegram app.</li>
+        </ol>
+    </div>
+
+</body>
+</html>
